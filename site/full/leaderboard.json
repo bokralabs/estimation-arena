@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-13T04:25:15+00:00",
+ "built_at": "2026-12-13T04:25:23+00:00",
  "contenders": [
   "sub:guess-search",
   "sub:hybrid-v4",
@@ -16,9 +16,9 @@
    "anchor": false,
    "contender": true,
    "sets": 80,
-   "elo": 1819.5553748474754,
-   "king_elo": 1720.4597642850126,
-   "score_elo": 1618.1168552719578
+   "elo": 1820.494741095405,
+   "king_elo": 1720.6060255448303,
+   "score_elo": 1620.5752042923343
   },
   {
    "key": "sub:hybrid-v4",
@@ -28,9 +28,9 @@
    "anchor": false,
    "contender": true,
    "sets": 180,
-   "elo": 1486.1045845304518,
-   "king_elo": 1508.3901462555714,
-   "score_elo": 1659.3304671070525
+   "elo": 1488.3960642096918,
+   "king_elo": 1509.1045050979387,
+   "score_elo": 1665.0931820098572
   },
   {
    "key": "sub:kooz-bot",
@@ -39,10 +39,10 @@
    "author": "Abdulrahman Boudi",
    "anchor": false,
    "contender": true,
-   "sets": 240,
-   "elo": 1469.7011151447361,
-   "king_elo": 1456.8620093596062,
-   "score_elo": 1611.4667796137237
+   "sets": 260,
+   "elo": 1476.573187663231,
+   "king_elo": 1459.1144749459306,
+   "score_elo": 1621.8282494796101
   },
   {
    "key": "sub:bitter-net",
@@ -51,10 +51,10 @@
    "author": "Essam Gouda",
    "anchor": false,
    "contender": true,
-   "sets": 240,
-   "elo": 1386.828948431999,
-   "king_elo": 1407.3486277234517,
-   "score_elo": 1305.3052450946327
+   "sets": 260,
+   "elo": 1379.5237682637955,
+   "king_elo": 1405.0044188147647,
+   "score_elo": 1293.3757504384369
   },
   {
    "key": "sub:bitter-search",
@@ -64,9 +64,9 @@
    "anchor": false,
    "contender": true,
    "sets": 180,
-   "elo": 1337.8099770453375,
-   "king_elo": 1406.9394523763578,
-   "score_elo": 1305.7806529126333
+   "elo": 1335.0122387678766,
+   "king_elo": 1406.1705755965356,
+   "score_elo": 1299.1276137797618
   }
  ],
  "direct": [
@@ -100,11 +100,11 @@
   {
    "a": "sub:bitter-net",
    "b": "sub:kooz-bot",
-   "a_wins": 31,
-   "draws": 8,
-   "b_wins": 41,
-   "sets": 80,
-   "clear": false
+   "a_wins": 35,
+   "draws": 9,
+   "b_wins": 56,
+   "sets": 100,
+   "clear": true
   },
   {
    "a": "sub:bitter-search",
