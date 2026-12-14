@@ -14,7 +14,7 @@ configs:
 
 Fixed practice deals for the card game Estimation, with full games played on them by bots and reference scores to compare against. Only bots play, so there are no human games here. MIT licence.
 
-Code and leaderboard: [estimation-arena](https://github.com/essamgouda97/estimation-arena).
+Code and leaderboard: [estimation-arena](https://github.com/bokralabs/estimation-arena).
 
 ## Reference scores
 

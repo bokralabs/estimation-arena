@@ -5,7 +5,7 @@
     "title": "How Estimation Arena rates a bot",
     "output": "site/diagrams/how-it-works.html",
     "quality_profile": "showcase",
-    "repository": { "url": "https://github.com/essamgouda97/estimation-arena", "provider": "github", "revision": "a85627e5d3e4e27b9cd4f99656499fa163ee51f6" }
+    "repository": { "url": "https://github.com/bokralabs/estimation-arena", "provider": "github", "revision": "a85627e5d3e4e27b9cd4f99656499fa163ee51f6" }
   },
   "components": [
     { "id": "bot", "type": "external", "label": "Your bot", "sublabel": "bots/NAME/", "pos": [40, 190], "size": [150, 70], "sources": [{ "path": "arena/bots.py", "line": 41, "label": "Manifest" }] },

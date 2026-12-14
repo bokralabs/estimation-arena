@@ -17,7 +17,7 @@ uv run python -m arena.models fetch      # the trained models, checked against t
 uv run pytest -q                         # must pass before any commit
 ```
 
-The current standings are at https://essamgouda97.github.io/estimation-arena/ and in
+The current standings are at https://bokralabs.github.io/estimation-arena/ and in
 `site/leaderboard.json`.
 
 For GPU training, a second environment:

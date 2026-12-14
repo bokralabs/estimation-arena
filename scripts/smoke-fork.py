@@ -11,7 +11,7 @@ import json
 import subprocess
 import sys
 
-REPO = "essamgouda97/estimation-arena"
+REPO = "bokralabs/estimation-arena"
 INSTALL_FILES = ("pyproject.toml", "uv.lock")  # these run with the engine token
 
 

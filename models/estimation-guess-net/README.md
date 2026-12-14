@@ -11,4 +11,4 @@ For each card a player cannot see, guesses which of the other three players hold
 
 The Self-taught + guesses bot uses it to imagine the hidden hands it searches over.
 
-Rated on the [Estimation Arena leaderboard](https://essamgouda97.github.io/estimation-arena/). Code and how to run it: [estimation-arena](https://github.com/essamgouda97/estimation-arena) (`train/guess_net.py`, `bots/guess-search`). Running it currently needs the rules engine, which is private.
+Rated on the [Estimation Arena leaderboard](https://bokralabs.github.io/estimation-arena/). Code and how to run it: [estimation-arena](https://github.com/bokralabs/estimation-arena) (`train/guess_net.py`, `bots/guess-search`). Running it currently needs the rules engine, which is private.

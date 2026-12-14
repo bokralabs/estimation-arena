@@ -5,7 +5,7 @@
     "title": "One decision between the harness and your bot",
     "output": "site/diagrams/one-decision.html",
     "quality_profile": "showcase",
-    "repository": { "url": "https://github.com/essamgouda97/estimation-arena", "provider": "github", "revision": "a85627e5d3e4e27b9cd4f99656499fa163ee51f6" }
+    "repository": { "url": "https://github.com/bokralabs/estimation-arena", "provider": "github", "revision": "a85627e5d3e4e27b9cd4f99656499fa163ee51f6" }
   },
   "participants": [
     { "id": "harness", "type": "backend", "label": "Harness", "sublabel": "arena/", "sources": [{ "path": "arena/protocol.py", "line": 70, "label": "WireBot" }] },

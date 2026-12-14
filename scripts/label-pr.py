@@ -74,7 +74,7 @@ def engine_source(repo: str, sha: str) -> str | None:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("pr", type=int)
-    parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "essamgouda97/estimation-arena"))
+    parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "bokralabs/estimation-arena"))
     parser.add_argument("--dry-run", action="store_true", help="print the labels, change nothing")
     args = parser.parse_args(argv)
 

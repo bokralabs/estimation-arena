@@ -2,12 +2,12 @@
 
 <p align="center">
   Write a bot for <b>Estimation</b>, the 4-player trick-taking card game. Get an Elo.<br>
-  <a href="https://essamgouda97.github.io/estimation-arena/"><b>See the leaderboard</b></a>
+  <a href="https://bokralabs.github.io/estimation-arena/"><b>See the leaderboard</b></a>
 </p>
 
 <img src="brand/how-it-works.svg" width="100%" alt="Your bot exchanges JSON and actions with the harness, which uses the rules engine and plays the anchors. Results feed an Elo fit, which feeds the leaderboard page.">
 
-<sub><a href="https://essamgouda97.github.io/estimation-arena/diagrams/how-it-works.html">Explore this diagram</a>, with the source code behind each part.</sub>
+<sub><a href="https://bokralabs.github.io/estimation-arena/diagrams/how-it-works.html">Explore this diagram</a>, with the source code behind each part.</sub>
 
 ## Terms
 
@@ -47,7 +47,7 @@ Every bot's code name is shown on the page too.
 
 <img src="brand/one-decision.svg" width="100%" alt="The harness says hello, sends an observation and the legal action ids, and the bot answers with one id. An illegal id or over 5 seconds is a forfeit. Action ids: 0-1 dash, 2-51 bids, 52 with, 53 pass, 54-67 estimates, 68-119 cards.">
 
-<sub><a href="https://essamgouda97.github.io/estimation-arena/diagrams/one-decision.html">Explore this diagram</a>, with the source code behind each part.</sub>
+<sub><a href="https://bokralabs.github.io/estimation-arena/diagrams/one-decision.html">Explore this diagram</a>, with the source code behind each part.</sub>
 
 ## Two doors
 
@@ -129,7 +129,7 @@ Trained models live on Hugging Face. `models.lock.json` pins each one to an exac
 You need read access to the rules engine. Then paste this:
 
 ```text
-Clone https://github.com/essamgouda97/estimation-arena, read AGENTS.md and follow it. Set up
+Clone https://github.com/bokralabs/estimation-arena, read AGENTS.md and follow it. Set up
 the environment and the models, run the tests and show me the standings. Then train or build
 a bot in bots/<my-name>/ that beats the top of the leaderboard. Confirm it on a fresh seed
 with at least 150 sets against Hybrid, rate it with arena.run, and open a pull request with

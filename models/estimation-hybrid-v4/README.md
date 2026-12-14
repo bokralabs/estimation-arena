@@ -12,4 +12,4 @@ By Yosif Elessawi, under the MIT licence. `hybrid.pt` is a PyTorch checkpoint ho
 
 At play time the bid net picks the bid. For each card, the bot keeps the card net's top 2 choices, imagines 32 deals of the hidden hands from the guess net that fit the bids so far, plays each deal to the end with the card net in all four seats, and plays the choice with the best average score.
 
-Rated on the [Estimation Arena leaderboard](https://essamgouda97.github.io/estimation-arena/). Code and how to run it: [estimation-arena](https://github.com/essamgouda97/estimation-arena) (`bots/hybrid-v4`). Running it currently needs the rules engine, which is private.
+Rated on the [Estimation Arena leaderboard](https://bokralabs.github.io/estimation-arena/). Code and how to run it: [estimation-arena](https://github.com/bokralabs/estimation-arena) (`bots/hybrid-v4`). Running it currently needs the rules engine, which is private.

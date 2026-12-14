@@ -31,7 +31,7 @@ from typing import Any
 
 BRANCH = "ladder-live"
 FEED = "ladder.json"
-REPO = os.environ.get("ESTIMATION_REPO", "https://github.com/essamgouda97/estimation-arena")
+REPO = os.environ.get("ESTIMATION_REPO", "https://github.com/bokralabs/estimation-arena")
 DATA = Path(os.environ.get("ESTIMATION_LADDER", Path.home() / "workspace" / "estimation-data" / "ladder"))
 STALE_S = 300  # a ladder silent this long has stopped, even if it never said so
 PUBLISH_EVERY_S = 30
